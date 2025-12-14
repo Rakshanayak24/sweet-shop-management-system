@@ -49,14 +49,16 @@ Admin UI: Jazzmin (Django Admin Interface)
 
 ## Setup
 # Backend
-cd backend_sweet
-pip install -r requirements.txt
-python manage.py makemigrations
-python manage.py migrate
-python manage.py runserver
+- cd backend_sweet
+- pip install -r requirements.txt
+- python manage.py makemigrations
+- python manage.py migrate
+- python manage.py runserver
+- Working URL : http://127.0.0.1:8000/admin/
 
 # Frontend
-cd sweet_frontend
-npm install
-npm start
+- cd sweet_frontend
+- npm install
+- npm start
+
 
